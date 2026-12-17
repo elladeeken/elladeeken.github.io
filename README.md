@@ -28,6 +28,9 @@ Copy an existing `<div class="paper">` block. For links and a click-to-open abst
 </div>
 ```
 
+## After changing style.css
+Bump the `?v=` date on the `style.css` link in `index.html` (e.g. `style.css?v=2027-01-05`) so browsers fetch the new version instead of a cached one.
+
 ## Changing colors
 All colors are set at the top of `style.css` (`:root { ... }`).
 

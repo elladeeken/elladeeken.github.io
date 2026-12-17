@@ -38,10 +38,11 @@ h1, h2, .brand { font-family: "IBM Plex Serif", Georgia, serif; }
 }
 .topbar-inner {
   display: flex; justify-content: space-between; align-items: center;
-  height: 3.25rem;
+  height: 3.75rem;
 }
-.brand { color: var(--text); font-weight: 600; }
-.brand:hover { text-decoration: none; }
+.brand { margin: 0; font-size: 1.45rem; font-weight: 600; line-height: 1; }
+.brand a { color: var(--head); }
+.brand a:hover { text-decoration: none; }
 .topbar nav a { margin-left: 1.5rem; color: var(--text); font-size: 0.95rem; }
 .topbar nav a:hover { color: var(--accent); text-decoration: none; }
 
@@ -56,8 +57,7 @@ h1, h2, .brand { font-family: "IBM Plex Serif", Georgia, serif; }
   object-fit: cover; object-position: center 25%;
   border-radius: 8px; margin-bottom: 1rem;
 }
-h1 { font-size: 1.6rem; font-weight: 600; color: var(--head); margin: 0 0 0.35rem; line-height: 1.2; }
-.title { color: var(--muted); margin: 0 0 0.75rem; font-size: 0.95rem; line-height: 1.5; }
+.title { color: var(--text); margin: 0 0 0.75rem; font-size: 0.95rem; line-height: 1.5; }
 .links { margin: 0; font-size: 0.95rem; line-height: 1.7; }
 
 .content { min-width: 0; max-width: 720px; }
@@ -118,8 +118,8 @@ details p { margin: 0.4rem 0 0; }
   body { font-size: 16px; }
   .layout { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2rem; }
   .sidebar { position: static; display: grid; grid-template-columns: 130px 1fr; column-gap: 1.25rem; align-items: center; }
-  .headshot { width: 130px; height: 156px; margin: 0; grid-row: span 3; }
-  h1 { font-size: 1.5rem; }
+  .headshot { width: 130px; height: 156px; margin: 0; grid-row: span 2; }
+  .brand { font-size: 1.25rem; }
   .title { margin-bottom: 0.4rem; }
   .topbar nav a { margin-left: 1rem; }
 }
