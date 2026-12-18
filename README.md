@@ -1,6 +1,6 @@
-# elladeeken.github.io
+# elladeeken.com
 
-Personal academic website. Plain HTML/CSS, served by GitHub Pages — no build step.
+Personal academic website — https://elladeeken.com Plain HTML/CSS, served by GitHub Pages — no build step.
 
 - `index.html` — all content (about, research, teaching)
 - `style.css` — styling (accent color is `--accent` at the top)
@@ -36,6 +36,6 @@ All colors are set at the top of `style.css` (`:root { ... }`).
 
 ## Preview locally
 ```bash
-python3 -m http.server 8765 --directory ~/elladeeken.github.io
+python3 -m http.server 8765 --directory ~/elladeeken.com
 ```
 Then open http://127.0.0.1:8765
