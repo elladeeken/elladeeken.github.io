@@ -12,13 +12,13 @@
 
 * { box-sizing: border-box; }
 
-html { font-size: 17px; scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+html { font-size: 16.5px; scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
 
 body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-family: "IBM Plex Sans", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
   line-height: 1.6;
   border-top: 4px solid var(--accent);
 }
@@ -27,6 +27,8 @@ body {
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+
+h2, .brand { font-family: "IBM Plex Serif", Georgia, serif; }
 
 /* ---------- top bar ---------- */
 .topbar {
@@ -38,10 +40,10 @@ a:hover { text-decoration: underline; }
   display: flex; justify-content: space-between; align-items: center;
   height: 3.75rem;
 }
-.brand { margin: 0; font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1; }
+.brand { margin: 0; font-size: 1.45rem; font-weight: 600; line-height: 1; }
 .brand a { color: var(--head); }
 .brand a:hover { text-decoration: none; }
-.topbar nav a { margin-left: 2rem; color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+.topbar nav a { margin-left: 2rem; color: var(--text); font-size: 0.92rem; }
 .topbar nav a:hover { color: var(--accent); text-decoration: none; }
 
 /* ---------- two-column layout ---------- */
@@ -56,7 +58,7 @@ a:hover { text-decoration: underline; }
   border-radius: 4px; margin-bottom: 1.1rem;
 }
 .title { color: var(--muted); margin: 0 0 0.8rem; font-size: 0.95rem; line-height: 1.55; }
-.links { margin: 0; font-size: 0.92rem; font-weight: 600; line-height: 1.8; }
+.links { margin: 0; font-size: 0.92rem; font-weight: 500; line-height: 1.8; }
 
 .content { min-width: 0; max-width: 700px; }
 
@@ -66,13 +68,12 @@ section.about { border-top: none; padding-top: 0; }
 .about p { margin: 0 0 1rem; font-size: 1.05rem; color: var(--text); }
 
 h2 {
-  font-size: 1.15rem; font-weight: 700; color: var(--head);
-  text-transform: uppercase; letter-spacing: 0.06em;
-  margin: 0 0 1rem;
+  font-size: 1.45rem; font-weight: 600; color: var(--head);
+  margin: 0 0 0.75rem; line-height: 1.25;
 }
 h3 {
-  font-size: 0.85rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.04em;
+  font-size: 0.75rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em;
   color: var(--faint); margin: 1.5rem 0 0.6rem;
 }
 h2 + h3 { margin-top: 0; }
@@ -109,7 +110,7 @@ details p { margin: 0.4rem 0 0; color: var(--muted); }
 
 /* ---------- footer ---------- */
 .footer {
-  color: var(--muted); font-size: 0.8rem; text-align: center;
+  color: var(--muted); font-size: 0.8rem;
   padding: 1.5rem 0 2.5rem;
   margin-top: 2.5rem; border-top: 1px solid var(--rule);
 }
@@ -120,7 +121,7 @@ details p { margin: 0.4rem 0 0; color: var(--muted); }
   .layout { grid-template-columns: 1fr; gap: 1.75rem; padding-top: 2rem; }
   .sidebar { position: static; display: grid; grid-template-columns: 130px 1fr; column-gap: 1.25rem; align-items: center; }
   .headshot { width: 130px; height: 156px; margin: 0; grid-row: span 2; }
-  .brand { font-size: 1.1rem; }
+  .brand { font-size: 1.25rem; }
   .title { margin-bottom: 0.4rem; }
   .topbar nav a { margin-left: 1.1rem; }
 }
