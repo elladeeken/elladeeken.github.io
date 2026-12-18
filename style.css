@@ -1,34 +1,32 @@
 /* Colors — change these to restyle the whole site */
 :root {
-  --bg: #faf7f0;          /* cream background */
-  --text: #2a2a26;
-  --muted: #6f6a5c;
-  --faint: #a8968a;       /* small-caps subheadings */
+  --bg: #fdfdfd;
+  --text: #1a1a1a;
+  --muted: #555;
+  --faint: #8a6d70;       /* small subheadings (muted maroon-gray) */
   --head: #6e1423;        /* name + section headings */
   --accent: #800000;      /* links (UChicago maroon) */
-  --accent-soft: #f1e1df; /* link-pill background */
-  --rule: #e8ddd0;
+  --accent-soft: #f5e6e6; /* link-pill background */
+  --rule: #e2e2e2;
 }
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+html { font-size: 17px; scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
 
 body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "IBM Plex Sans", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-  font-size: 17px;
+  font-family: "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
   line-height: 1.6;
+  border-top: 4px solid var(--accent);
 }
 
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
-
-h1, h2, .brand { font-family: "IBM Plex Serif", Georgia, serif; }
 
 /* ---------- top bar ---------- */
 .topbar {
@@ -40,53 +38,56 @@ h1, h2, .brand { font-family: "IBM Plex Serif", Georgia, serif; }
   display: flex; justify-content: space-between; align-items: center;
   height: 3.75rem;
 }
-.brand { margin: 0; font-size: 1.45rem; font-weight: 600; line-height: 1; }
+.brand { margin: 0; font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1; }
 .brand a { color: var(--head); }
 .brand a:hover { text-decoration: none; }
-.topbar nav a { margin-left: 1.5rem; color: var(--text); font-size: 0.95rem; }
+.topbar nav a { margin-left: 2rem; color: var(--muted); font-size: 0.92rem; font-weight: 500; }
 .topbar nav a:hover { color: var(--accent); text-decoration: none; }
 
 /* ---------- two-column layout ---------- */
 .layout {
   display: grid; grid-template-columns: 250px 1fr; gap: 3.5rem;
-  padding-top: 2.5rem;
+  padding-top: 3rem;
 }
-.sidebar { position: sticky; top: 5rem; align-self: start; }
+.sidebar { position: sticky; top: 6rem; align-self: start; }
 .headshot {
   display: block; width: 250px; height: 300px;
   object-fit: cover; object-position: center 25%;
-  border-radius: 8px; margin-bottom: 1rem;
+  border-radius: 4px; margin-bottom: 1.1rem;
 }
-.title { color: var(--text); margin: 0 0 0.75rem; font-size: 0.95rem; line-height: 1.5; }
-.links { margin: 0; font-size: 0.95rem; line-height: 1.7; }
+.title { color: var(--muted); margin: 0 0 0.8rem; font-size: 0.95rem; line-height: 1.55; }
+.links { margin: 0; font-size: 0.92rem; font-weight: 600; line-height: 1.8; }
 
-.content { min-width: 0; max-width: 720px; }
-.about p { margin: 0 0 0.75rem; font-size: 1.08rem; }
-.about { padding-top: 0; }
+.content { min-width: 0; max-width: 700px; }
 
 /* ---------- sections ---------- */
-section { padding-top: 1.25rem; }
+section { border-top: 1px solid var(--rule); padding: 1.75rem 0 0.5rem; }
+section.about { border-top: none; padding-top: 0; }
+.about p { margin: 0 0 1rem; font-size: 1.05rem; color: var(--text); }
+
 h2 {
-  font-size: 1.45rem; font-weight: 600; color: var(--head);
-  margin: 1rem 0 0.4rem;
+  font-size: 1.15rem; font-weight: 700; color: var(--head);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  margin: 0 0 1rem;
 }
 h3 {
-  font-size: 0.75rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.08em;
-  color: var(--faint); margin: 1.4rem 0 0.5rem;
+  font-size: 0.85rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  color: var(--faint); margin: 1.5rem 0 0.6rem;
 }
+h2 + h3 { margin-top: 0; }
 
 /* ---------- papers ---------- */
-.paper { margin: 0 0 1.1rem; }
+.paper { margin: 0 0 1.25rem; }
 .paper p { margin: 0; }
-.paper-title { font-weight: 600; }
+.paper-title { font-size: 1rem; font-weight: 600; }
 .paper-title a { color: var(--text); }
-.paper-title a:hover { color: var(--accent); }
-.meta { color: var(--muted); font-size: 0.92rem; }
+.paper-title a:hover { color: var(--accent); text-decoration: none; }
+.meta { color: var(--muted); font-size: 0.88rem; }
 
 /* link pills: <a class="pill" href="...">pdf</a> */
 .pill {
-  display: inline-block; font-size: 0.78rem; line-height: 1.6;
+  display: inline-block; font-size: 0.78rem; font-weight: 600; line-height: 1.6;
   padding: 0 0.6rem; border-radius: 999px; margin: 0.3rem 0.3rem 0 0;
   background: var(--accent-soft); color: var(--accent);
 }
@@ -97,29 +98,29 @@ details { display: inline; font-size: 0.92rem; }
 summary { cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 details[open] { display: block; }
-details p { margin: 0.4rem 0 0; }
+details p { margin: 0.4rem 0 0; color: var(--muted); }
 
 /* ---------- teaching ---------- */
-.note { color: var(--muted); margin: 0 0 0.75rem; font-size: 0.92rem; }
-.course { margin: 0 0 0.9rem; }
+.note { color: var(--muted); margin: -0.5rem 0 1rem; font-size: 0.88rem; }
+.course { margin: 0 0 1rem; }
 .course p { margin: 0; }
-.course-title { font-weight: 600; }
+.course-title { font-size: 1rem; font-weight: 600; }
 .code { font-weight: 400; color: var(--faint); font-size: 0.82rem; margin-left: 0.35rem; white-space: nowrap; }
 
 /* ---------- footer ---------- */
 .footer {
-  color: var(--faint); font-size: 0.82rem;
-  padding-top: 1.5rem; padding-bottom: 2.5rem;
+  color: var(--muted); font-size: 0.8rem; text-align: center;
+  padding: 1.5rem 0 2.5rem;
   margin-top: 2.5rem; border-top: 1px solid var(--rule);
 }
 
 /* ---------- mobile ---------- */
 @media (max-width: 760px) {
-  body { font-size: 16px; }
-  .layout { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2rem; }
+  html { font-size: 16px; }
+  .layout { grid-template-columns: 1fr; gap: 1.75rem; padding-top: 2rem; }
   .sidebar { position: static; display: grid; grid-template-columns: 130px 1fr; column-gap: 1.25rem; align-items: center; }
   .headshot { width: 130px; height: 156px; margin: 0; grid-row: span 2; }
-  .brand { font-size: 1.25rem; }
+  .brand { font-size: 1.1rem; }
   .title { margin-bottom: 0.4rem; }
-  .topbar nav a { margin-left: 1rem; }
+  .topbar nav a { margin-left: 1.1rem; }
 }
