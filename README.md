@@ -1,6 +1,6 @@
 # elladeeken.com
 
-Personal academic website — https://elladeeken.com Plain HTML/CSS, served by GitHub Pages — no build step.
+Personal academic website at https://elladeeken.com. Plain HTML/CSS, served by GitHub Pages — no build step.
 
 - `index.html` — all content (about, research, teaching)
 - `style.css` — styling (accent color is `--accent` at the top)
